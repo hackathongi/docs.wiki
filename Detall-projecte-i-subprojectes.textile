@@ -1,5 +1,3 @@
-# Introducció
-
 Nota: aquest document ha set fruït del treball de l'equip organitzador amb voluntat d'estructurar el projecte en micro-reptes que puguin assolir grups reduïts. Òbviament qualsevol nou projecte o idea serà més que benvinguda.
 
 
