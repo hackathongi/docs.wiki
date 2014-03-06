@@ -1,5 +1,8 @@
 # Introducció
 
+Nota: aquest document ha set fruït del treball de l'equip organitzador amb voluntat d'estructurar el projecte en micro-reptes que puguin assolir grups reduïts. Òbviament qualsevol nou projecte o idea serà més que benvinguda i tirada endavant després de la formació d'un equip.
+
+
 **Idea**: Sistema simple i fàcilment integrable per demanar opinions als clients de comerços online (tant de producte físic com no) per tal de demanar opinions als clients d’aquests sites i publicar-les a la web.
 
 
