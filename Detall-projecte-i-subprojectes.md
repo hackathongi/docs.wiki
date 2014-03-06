@@ -93,7 +93,9 @@ Web pública, widget, pàgina d'opinions de clients, etc...
 
 
 
-## Móduls de negoci i comunicació: la organització i els grups que es facin són totalment lliures però aquí venen unes idees sobre el que es pot fer:
+## Móduls de negoci i comunicació
+
+NOTA: la organització i els grups que es facin són totalment lliures però aquí venen unes idees sobre el que es pot fer:
 
 - Naming + USP (unique selling proposition = Slogan)
 - Anàlisi de la competència: Ekomi / E Trusted / … Número de clients, número de opinions, facturació
