@@ -33,7 +33,7 @@ Aquestes opinions es mostren en una pàgina que l’usuari de la plataforma pot 
 
 
 
-# Mòduls / Subprojectes / Equips
+# Mòduls tècnics
 
 ## Móduls principals
 
@@ -77,7 +77,7 @@ PUNTS CLAU: Taules Users, Clients i Opinions
 
 
 
-## Móduls Growth hacking
+# Móduls Growth hacking
 
 Discl.: idees per poder llançar el probjecte vinculades amb els equips de negoci. Pràctiques (no sempre honrades) per accelerar l'arrancada.
 
@@ -87,15 +87,27 @@ Discl.: idees per poder llançar el probjecte vinculades amb els equips de negoc
 
 
 
+# Mòduls de Comunicació i disseny
+NOTA: la organització i els grups que es facin són totalment lliures però aquí venen unes idees sobre el que es pot fer:
+**Disseny de totes les webs** Web pública, widget, pàgina d'opinions de clients, etc...
+**Disseny branding, marca, logo**
+- Suport en disseny/usabilitat als equips tècnics
+- Definició dels continguts del Site
+- Optimització SEO dels continguts que generen els plugins dins l’ecommerce
+- Optimització SEO del site de Josafat
+- Suport al mailing de l’equip de negoci
+- Comunicació del servei en general
+- Update blog hackatonGi (no en tenim, però es pot fer :D)
+- fotos
+- videos dels participants donant la seva opinió
+- videos dels particpants explicant perquè han vingut
+- redacció del contingut minut a minut
+- twitter de l’event
+- Creació de projecte a Linkedin i comunicació amb els participants
+- Anàlisi SEO / SEM de la competència
 
-## Disseny de totes les webs
-Web pública, widget, pàgina d'opinions de clients, etc...
 
-
-
-
-## Móduls de negoci i comunicació
-
+## Mòduls de negoci
 NOTA: la organització i els grups que es facin són totalment lliures però aquí venen unes idees sobre el que es pot fer:
 
 - Naming + USP (unique selling proposition = Slogan)
@@ -112,14 +124,6 @@ NOTA: la organització i els grups que es facin són totalment lliures però aqu
 - Crear base de dades de possibles clients i possibles institucions
 - Redacció de mail de presentació del servei per a client i institucions
 - Definir possible oferta a institucions per als seus afiliats. ex: cluster e-commerce Girona, o per empreses de desenvolupament de e-commerce
-- Update blog hackatonGi (no en tenim, però es pot fer :D)
-- fotos
-- videos dels participants donant la seva opinió
-- videos dels particpants explicant perquè han vingut
-- redacció del contingut minut a minut
-- twitter de l’event
-- Creació de projecte a Linkedin i comunicació amb els participants
-- Anàlisi SEO / SEM de la competència
 - Business plan / business planS
 
 
