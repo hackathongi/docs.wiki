@@ -6,9 +6,7 @@
 **Explicació del projecte**
 
 El fluxe de la plataforma és simple. Tot s’inicia amb una “comanda” en una web d’un usuari de la plataforma, quan aquesta s’ha realitzat s’envien les dades del client que l’ha realitzada i de la comanda en sí al nostre servidor i s’emmagatzemen a la base de dades.
-
 D’aquí, al cap de x dies s’envia un e-mail al client que ha fet la compra i se li demana que valori el servei i aquesta valoració queda emmagatzemada a la nostra base de dades: text explicatiu, estrelles de valoració, etc…
-
 Aquestes opinions es mostren en una pàgina que l’usuari de la plataforma pot vincular fàcilment en la seva web. Si a més es demanen opinions de productes concrets (s’hauria de plantejar aquest mòdul ja que està en el grup d’opcionals) pot mostrar les opions en la fitxa del producte concret
 
 
@@ -24,6 +22,10 @@ Aquestes opinions es mostren en una pàgina que l’usuari de la plataforma pot 
 
 
 **Referents**: Ekomi / Trusted Shops / Confianza online / ...
+
+
+
+
 
 
 
@@ -67,9 +69,11 @@ PUNTS CLAU: Taules Users, Clients i Opinions
 
 
 
+
 ## Móduls opcionals
 
 **Pàgina simple per poder contestar** / intercanviar opinions amb els clients que han deixat ressenyes negatives. És a dir, oferir una plataforma de diàleg entre els usuaris del servei i els seus clients per poder-los, per exemple, agraïr la opinió
+
 
 
 
@@ -78,17 +82,19 @@ Discl.: idees per poder llençar el probjecte vinculades amb els equips de negoc
 
 **Robador d’opinions** dels sistemes de la competència. Actualment hi ha sistemes similars com els esmentats anteriorment. Una idea possible a fi de poder llençar el projecte seria fer un scrapper que “estirés” les opinions que tenen actuals clients d’altres plataformes i enviar-los directament un e-mail amb la seva pàgina ja omplerta amb les opinions que han deixat els seus clients a les webs de serveis similars i oferir-los un preu molt més competitiu. Si els equips de negoci ho veuen una bona idea i hi ha un equip tècnic que vulgui desenvolupar aquesta part pot ser també un mòdul interessant
 
-** Tenir una landing on un usuari o més d'un demanin opinions validades d'un e-commerce.** I en base això, demanar al e-commerce que provi el nostre servei, perquè tenim usuaris que volen saber-ne la opinió. Caldria tenir una landing dinàmica per al màxim número de e-commerce que poguem identificar i una de genèrica per a qualsevol e-commece(que l'usuari l'indiqui). Un cop la web instal·la el servei contestem als usuaris interessats (això es pot deixar com a manual). És interessant tenir un comptador per a saber el nombre de persones que han demanat opinions per un e-commerce.
+**Tenir una landing on un usuari o més d'un demanin opinions validades d'un e-commerce.** I en base això, demanar al e-commerce que provi el nostre servei, perquè tenim usuaris que volen saber-ne la opinió. Caldria tenir una landing dinàmica per al màxim número de e-commerce que poguem identificar i una de genèrica per a qualsevol e-commece(que l'usuari l'indiqui). Un cop la web instal·la el servei contestem als usuaris interessats (això es pot deixar com a manual). És interessant tenir un comptador per a saber el nombre de persones que han demanat opinions per un e-commerce.
+
+
 
 
 ## Móduls de disseny i comunicació
 
-Marca, disseny de totes les webs: web pública, widget, pàgina de opinions dels clients, etc...
+**Marca, disseny de totes les webs**: web pública, widget, pàgina de opinions dels clients, etc...
 
-Comercial: buscar potencials clients pel servei, preparar mailing i comunicació, oferir-los estratègies de migració de serveis actuals (com a través del treball dels grups de growth hacking), etc...
+**Comercial**: buscar potencials clients pel servei, preparar mailing i comunicació, oferir-los estratègies de migració de serveis actuals (com a través del treball dels grups de growth hacking), etc...
 
-Legal
+**Legal**
 
-Comunicació on-line del projecte, premsa, etc...
+**Comunicació on-line** del projecte, premsa, etc...
 
 
