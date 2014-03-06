@@ -1,4 +1,4 @@
-# INTRODUCCIÓ
+# Introducció
 
 **Idea**: Sistema simple i fàcilment integrable per demanar opinions als clients de comerços online (tant de producte físic com no) per tal de demanar opinions als clients d’aquests sites i publicar-les a la web.
 
@@ -32,7 +32,7 @@ Aquestes opinions es mostren en una pàgina que l’usuari de la plataforma pot 
 
 # Mòduls / Subprojectes / Equips
 
-## MÓDULS PRINCIPALS
+## Móduls principals
 
 **Equip d’integració:** aquest equip serà l’encarregat d’integrar el treball de tota la resta d’equips. És a dir, gestionarà els GITs i anirà mantinguent-se al corrent de les evolucions de cada equip i anar desplegant les últimes versions tant la servidor de desenvolupament com al de producció.
 
