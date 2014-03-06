@@ -87,14 +87,43 @@ Discl.: idees per poder llençar el probjecte vinculades amb els equips de negoc
 
 
 
-## Móduls de disseny i comunicació
+## Disseny de totes les webs
+Web pública, widget, pàgina d'opinions de clients, etc...
 
-**Marca, disseny de totes les webs**: web pública, widget, pàgina de opinions dels clients, etc...
+
+
+
+## Móduls de negoci i comunicació: la organització i els grups que es facin són totalment lliures però aquí venen unes idees sobre el que es pot fer:
+
+- Naming + USP (unique selling proposition = Slogan)
+- Anàlisi de la competència: Ekomi / E Trusted / … Número de clients, número de opinions, facturació
+- Preu del servei, opcions de servei,....
+- Principals clients de cada servei
+- Acords amb que tenen amb altres empreses o institucions
+- Definició / escala de serveis
+- Redacció de continguts de la web en català, castellà, anglès i francès (blog?)
+- Anàlisi de mercat (*equip per país)
+- Principals e-commerce Espanya / França / Anglaterra
+- Servei d’opinions que utilitzen
+- Identificació de clients
+- Crear base de dades de possibles clients i possibles institucions
+- Redacció de mail de presentació del servei per a client i institucions
+- Definir possible oferta a institucions per als seus afiliats. ex: cluster e-commerce Girona, o per empreses de desenvolupament de e-commerce
+- Update blog hackatonGi (no en tenim, però es pot fer :D)
+- fotos
+- videos dels participants donant la seva opinió
+- videos dels particpants explicant perquè han vingut
+- redacció del contingut minut a minut
+- twitter de l’event
+- Creació de projecte a Linkedin i comunicació amb els participants
+- Anàlisi SEO / SEM de la competència
+- Business plan / business planS
+
+
 
 **Comercial**: buscar potencials clients pel servei, preparar mailing i comunicació, oferir-los estratègies de migració de serveis actuals (com a través del treball dels grups de growth hacking), etc...
 
 **Legal**
 
 **Comunicació on-line** del projecte, premsa, etc...
-
 
