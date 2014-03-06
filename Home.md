@@ -1,1 +1,2 @@
-Welcome to the docs wiki!
+Welcome to Hackathon Girona, la comunicat de l'anell!
+
