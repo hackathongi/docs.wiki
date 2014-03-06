@@ -3,8 +3,6 @@ Welcome to Hackathon Girona, la comunicat de l'anell!
 
 **Documentació important**
 
-https://github.com/hackathongi/docs/wiki/Planning-del-Hackathon
-
 - [Planificació del Hackató](https://github.com/hackathongi/docs/wiki/Planning-del-Hackathon)
 - [Detall del projecte i subprojectes](https://github.com/hackathongi/docs/wiki/Detall-projecte-i-subprojectes)
 
