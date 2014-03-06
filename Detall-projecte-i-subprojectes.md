@@ -107,7 +107,7 @@ NOTA: la organització i els grups que es facin són totalment lliures però aqu
 - Anàlisi SEO / SEM de la competència
 
 
-## Mòduls de negoci
+# Mòduls de negoci
 NOTA: la organització i els grups que es facin són totalment lliures però aquí venen unes idees sobre el que es pot fer:
 
 - Naming + USP (unique selling proposition = Slogan)
