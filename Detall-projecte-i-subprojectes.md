@@ -71,16 +71,14 @@ PUNTS CLAU: Taules Users, Clients i Opinions
 **Web pública**: treballar amb els equips de negoci i disseny per fer una web on anunciar el servei. Exposar punts forts, què s’ofereix, etc… pot estar completat amb un video explicatiu, formulari de contacte, etc...
 
 
-
-
 ## Móduls opcionals
 
 **Pàgina simple per poder contestar** / intercanviar opinions amb els clients que han deixat ressenyes negatives. És a dir, oferir una plataforma de diàleg entre els usuaris del servei i els seus clients per poder-los, per exemple, agraïr la opinió
 
 
 
-
 ## Móduls Growth hacking
+
 Discl.: idees per poder llançar el probjecte vinculades amb els equips de negoci. Pràctiques (no sempre honrades) per accelerar l'arrancada.
 
 **Extractor d’opinions** de sistemes similars que ja tenen clients. Actualment hi ha sistemes similars com els esmentats anteriorment. Una idea possible a fi de poder llençar el projecte seria fer un scrapper que “estirés” les opinions que tenen actuals clients d’altres plataformes i enviar-los directament un e-mail amb la seva pàgina ja omplerta amb les opinions que han deixat els seus clients a les webs de serveis similars i oferir-los un preu molt més competitiu. Si els equips de negoci ho veuen una bona idea i hi ha un equip tècnic que vulgui desenvolupar aquesta part pot ser també un mòdul interessant
