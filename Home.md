@@ -8,7 +8,7 @@ Welcome to Hackathon Girona, la comunicat de l'anell!
 
 
 
-**Elements tècnics pràctica**
+**Elements tècnics**
 
 - [Base de dades inicial](https://github.com/hackathongi/docs/wiki/Base-de-dades-incial)
 
