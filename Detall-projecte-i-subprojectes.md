@@ -1,9 +1,9 @@
-= INTRODUCCIÓ
+# INTRODUCCIÓ
 
-((*Idea*)): Sistema simple i fàcilment integrable per demanar opinions als clients de comerços online (tant de producte físic com no) per tal de demanar opinions als clients d’aquests sites i publicar-les a la web.
+**Idea**: Sistema simple i fàcilment integrable per demanar opinions als clients de comerços online (tant de producte físic com no) per tal de demanar opinions als clients d’aquests sites i publicar-les a la web.
 
 
-((*Explicació del projecte*))
+**Explicació del projecte**
 
 El fluxe de la plataforma és simple. Tot s’inicia amb una “comanda” en una web d’un usuari de la plataforma, quan aquesta s’ha realitzat s’envien les dades del client que l’ha realitzada i de la comanda en sí al nostre servidor i s’emmagatzemen a la base de dades.
 
@@ -12,10 +12,10 @@ D’aquí, al cap de x dies s’envia un e-mail al client que ha fet la compra i
 Aquestes opinions es mostren en una pàgina que l’usuari de la plataforma pot vincular fàcilment en la seva web. Si a més es demanen opinions de productes concrets (s’hauria de plantejar aquest mòdul ja que està en el grup d’opcionals) pot mostrar les opions en la fitxa del producte concret
 
 
-((*Objectiu*)): Millorar la confiança de futurs compradors ja que podran visualitzar opinions reals i auditades.
+**Objectiu**: Millorar la confiança de futurs compradors ja que podran visualitzar opinions reals i auditades.
 
 
-Perquè s’ha escollit aquest projecte: Es va escollir aquest projecte d’un llistat de més de 10 perquè va semblar que complia amb les següents característiques:
+**Perquè s’ha escollit aquest projecte**: Es va escollir aquest projecte d’un llistat de més de 10 perquè va semblar que complia amb les següents característiques:
 
 * És un projecte simple d’entendre i pràctic d’explicar
 * És un projecte no massa complexe tècnicat realitzable en 24h :)
@@ -23,7 +23,7 @@ Perquè s’ha escollit aquest projecte: Es va escollir aquest projecte d’un l
 * És un projecte que cobreix una necessitat clara que pot ser utilitzat pels assistents o altra gent
 
 
-((*Referents*)): Ekomi / Trusted Shops / Confianza online / ...
+**Referents**: Ekomi / Trusted Shops / Confianza online / ...
 
 
 
