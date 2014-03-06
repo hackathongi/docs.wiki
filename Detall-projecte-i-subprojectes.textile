@@ -19,7 +19,7 @@ Aquestes opinions es mostren en una pàgina que l’usuari de la plataforma pot 
 **Perquè s’ha escollit aquest projecte**: Es va escollir aquest projecte d’un llistat de més de 10 perquè va semblar que complia amb les següents característiques:
 
 * És un projecte simple d’entendre i pràctic d’explicar
-* És un projecte no massa complexe tècnicat realitzable en 24h :)
+* És un projecte no massa complexe tècnicament realitzable en 24h :)
 * Es pot desgranar en petits subprojectes i la integració d’aquests no és massa complexa
 * És un projecte que cobreix una necessitat clara que pot ser utilitzat pels assistents o altra gent
 
@@ -43,7 +43,7 @@ PUNTS CLAU: BBDD, Coordinadors
 
 **Base de dades i API**: Aquest equip serà responsable de mantenir la base de dades, decidir sobre si s’apliquen o no els canvis que requereixin els diferents equips. Ningú podrà modificar el model sense passar prèviament per una reunió amb aquest equip. A més, desenvoluparan una API el més REST possible per tal que els equips que necessiten interactuar amb al base de dades puguin fer-ho.
 
-PUNTS CLAU: BBDD
+PUNTS CLAU: BBDD, WebServices
 
 **Módul de prestashop / Magento / Wordpress / etc…** (cada equip en pot ser un de diferent): Desenvolupament de mòduls per les principals plataformes d’e-commerce del mercat per tal que cada vegada que es realitza una comanda aquesta sigui enviada al nostre servidor. Caldrà revisar la documentació de cada plataforma per fer un sistema estandard. En magento, prestashop, shopify, el model és molt clar, però seran més que benvingudes idees d’integració amb wordpress i altres sistemes que de ben segur s’usen per “vendre online” com per exemple, un plug-in per demanar opinió a un client d’una web de lloguer de cases rurals.
 
