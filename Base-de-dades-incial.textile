@@ -1,5 +1,6 @@
 A continuació es facilita una BBDD bàsica de partida que de ben segur anirà siguent modificada pels diferents equips.
 
+"Script de creació de la BBDD inicial":https://github.com/hackathongi/docs/wiki/Script-de-creaci%C3%B3-de-la-BBDD-inicial
 
 - [Script de creació de la BBDD inicial](https://github.com/hackathongi/docs/wiki/Script-de-creació-de-la-BBDD-inicial)
 - [Fitxer del mySQL Workbench](http://hackathongi.cat/Model-HackathonGi.mwb)
