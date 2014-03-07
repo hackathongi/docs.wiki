@@ -4,7 +4,8 @@ Welcome to Hackathon Girona, la comunicat de l'anell!
 **Documentació pràctica**
 
 - [Planificació del Hackató](https://github.com/hackathongi/docs/wiki/Planning-del-Hackathon)
-- [Detall del projecte i subprojectes](https://github.com/hackathongi/docs/wiki/Detall-projecte-i-subprojectes)
+- [Descripció del projecte](https://github.com/hackathongi/docs/wiki/Descripci%C3%B3-del-projecte)
+- [Detall dels subprojectes o mòduls](https://github.com/hackathongi/docs/wiki/Detall-dels-subprojectes-o-m%C3%B2duls)
 
 
 
