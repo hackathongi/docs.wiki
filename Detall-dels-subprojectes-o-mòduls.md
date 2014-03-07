@@ -2,11 +2,12 @@
 
 ## Móduls principals
 
-**Equip d’integració:** aquest equip serà l’encarregat d’integrar el treball de tota la resta d’equips. És a dir, gestionarà els repositoris (GITs) i estarà al corrent de les evolucions de cada equip per tal d'anar desplegant les últimes versions tant la servidor de desenvolupament com al de producció.
+**Equip d’integració i Base de dades:** aquest equip serà l’encarregat d’integrar el treball de tota la resta d’equips. És a dir, gestionarà els repositoris (GITs) i estarà al corrent de les evolucions de cada equip per tal d'anar desplegant les últimes versions tant la servidor de desenvolupament com al de producció.
+També serà el responsable de mantenir la base de dades, decidir sobre si s’apliquen o no els canvis que requereixin els diferents equips. Ningú podrà modificar el model sense passar prèviament per una reunió amb aquest equip. 
 
 PUNTS CLAU: BBDD, Coordinadors
 
-**Base de dades i API**: Aquest equip serà responsable de mantenir la base de dades, decidir sobre si s’apliquen o no els canvis que requereixin els diferents equips. Ningú podrà modificar el model sense passar prèviament per una reunió amb aquest equip. A més, desenvoluparan una API el més REST possible per tal que els equips que necessiten interactuar amb al base de dades puguin fer-ho.
+** API**: Desenvoluparan una API el més REST possible per tal que els equips que necessiten interactuar amb al base de dades puguin fer-ho.
 
 PUNTS CLAU: BBDD, WebServices
 
