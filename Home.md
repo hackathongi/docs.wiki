@@ -11,7 +11,7 @@ Welcome to Hackathon Girona, la comunicat de l'anell!
 
 **Elements tècnics**
 
-- [Base de dades inicial](https://github.com/hackathongi/docs/wiki/Base-de-dades-incial)
+- [Base de dades actual](https://github.com/hackathongi/api/wiki)
 - [Gmail Hackathon] (https://github.com/hackathongi/docs/wiki/mail)
 
 
