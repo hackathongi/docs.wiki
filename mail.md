@@ -1,4 +1,4 @@
-Compte Gmail HackathonGi
+# Compte Gmail HackathonGi #
 
-hackathongi@gmail.com
+hackathongi@gmail.com <br/>
 HackParc14
